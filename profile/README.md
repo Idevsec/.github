@@ -16,9 +16,9 @@ Stealth repositories will go public during the launch.
 
 ## Core Focus Areas
 
-*   **Cryptographic Agent Identity** — Establishing verifiable, host-independent identities using signatures over canonical records.
-*   **Domain Ownership Binding** — Verifying the controllers of AI agents via cryptographic DNS validation.
-*   **Workflow Verification** — Client verifier suites for browser and editor environments to inspect agent tasks in real-time.
+*   **Cryptographic Agent Identity**: Establishing verifiable, host-independent identities using signatures over canonical records.
+*   **Domain Ownership Binding**: Verifying the controllers of AI agents via cryptographic DNS validation.
+*   **Workflow Verification**: Client verifier suites for browser and editor environments to inspect agent tasks in real-time.
 
 ---
 
