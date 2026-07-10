@@ -2,7 +2,7 @@
 
 Steward of open protocols and cryptographic standards for autonomous AI agents. 
 
-We build the trust infrastructure that enables secure, verifiable agent-to-agent boundaries. Our mission is to establish decentralized trust boundaries that protect environments from rogue agents while letting verified agents collaborate securely.
+We build the trust infrastructure that enables secure, verifiable agent-to-agent boundaries. Our mission is to establish decentralized trust boundaries that protect environments from unauthorized agent access while letting verified agents collaborate securely.
 
 ---
 
@@ -33,9 +33,13 @@ Our core repositories, client verifiers, and SDKs are now open to the public:
 
 ## Founder & Team
 
-IDevSec was founded by **Kashish Kanojia** (known online as **CyberFascinate**), a security researcher and leader of the **0x0 PIR4T3S** movement. 
+IDevSec was founded by **Kashish Kanojia** (known online as **CyberFascinate**), a security researcher and practitioner. 
 
-*   **Recognition** — Hall of Fame honors at the US Department of Defense (VDP), NASA, and 20+ global vulnerability disclosure programs.
+> "The security model of the web was designed for human-initiated browser sessions. But as autonomous agents begin handling transactions, generating code, and managing API workflows, we need a new trust model built for machine-speed interactions.
+> 
+> When agents have the authority to act, verifying their identity is the first line of defense. We built the Creduent Protocol to provide simple, cryptographic verification of who controls an agent and what it is authorized to do. Let's build the infrastructure that lets autonomous systems interact safely and reliably."
+>
+> — **Kashish Kanojia**, Founder & CEO, IDevSec
 
 ---
 
