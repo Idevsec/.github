@@ -6,11 +6,20 @@ We build the trust infrastructure that enables secure, verifiable agent-to-agent
 
 ---
 
-## Code Drops July 11
+## Creduent Protocol Launch (July 11, 2026)
 
-We are launching our core specifications, client verifiers, and SDKs on July 11.
+Our core repositories, client verifiers, and SDKs are now open to the public:
 
-Stealth repositories will go public during the launch.
+### Specifications & Registry
+*   **[creduent](https://github.com/idevsec/creduent)** — Core specification documents (CREDUENT-001 to CREDUENT-006), schemas, and the reference registry server implementation.
+
+### Developer SDKs & Tooling
+*   **[creduent-js](https://github.com/idevsec/creduent-js)** — JavaScript and TypeScript client SDK for verifying agent signatures in Node.js/web applications.
+*   **[creduent-python](https://github.com/idevsec/creduent-python)** — Native Python client SDK for agent trust verification.
+*   **[creduent-cli](https://github.com/idevsec/creduent-cli)** — Developer CLI tool to initialize, sign, and verify `agent.json` configurations.
+
+### Client Verification Suites
+*   **[IdentaBar](https://github.com/idevsec/IdentaBar)** — The reference verification client suite, containing the Manifest V3 browser extension and the VS Code desktop IDE extension.
 
 ---
 
@@ -33,3 +42,4 @@ IDevSec was founded by **Kashish Kanojia** (known online as **CyberFascinate**),
 ## Contact & Security
 
 To report vulnerability findings, refer to our security policy or email security@idevsec.com. For general operations, contact hello@idevsec.com.
+
